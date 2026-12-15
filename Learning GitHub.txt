@@ -1,0 +1,10 @@
+MY FIRST GITHUB UPLOAD
+
+Project: Learning GitHub
+Purpose: Practising file uploads
+
+My future projects:
+1. Excel automation
+2. Python reporting
+3. Production MIS dashboard
+4. AI-assisted applications
